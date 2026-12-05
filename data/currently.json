@@ -47,22 +47,31 @@
         "url": "https://music.163.com/#/song?id=27867073"
       },
       {
-        "id": 2606310176,
-        "name": "Miniskirt (Japanese Version)",
-        "artists": "AOA",
-        "cover": "https://p1.music.126.net/H8k8k5xFrO7UMI_imRRgEg==/109951169764804153.jpg",
-        "playCount": 0,
-        "weeklyRank": 6,
-        "url": "https://music.163.com/#/song?id=2606310176"
-      },
-      {
         "id": 1891431677,
         "name": "武家坡2021",
         "artists": "龍猛寺寬度",
         "cover": "https://p1.music.126.net/e4Y2PIsxMBbC1yx9WdbrxQ==/109951166577778160.jpg",
         "playCount": 0,
-        "weeklyRank": 7,
+        "weeklyRank": 6,
         "url": "https://music.163.com/#/song?id=1891431677"
+      },
+      {
+        "id": 2606310176,
+        "name": "Miniskirt (Japanese Version)",
+        "artists": "AOA",
+        "cover": "https://p1.music.126.net/H8k8k5xFrO7UMI_imRRgEg==/109951169764804153.jpg",
+        "playCount": 0,
+        "weeklyRank": 7,
+        "url": "https://music.163.com/#/song?id=2606310176"
+      },
+      {
+        "id": 29753938,
+        "name": "Santa Tell Me",
+        "artists": "Ariana Grande",
+        "cover": "https://p1.music.126.net/S-vEtKGuE7V2hHEkXJ7zdA==/109951169069097690.jpg",
+        "playCount": 0,
+        "weeklyRank": 8,
+        "url": "https://music.163.com/#/song?id=29753938"
       },
       {
         "id": 254319,
@@ -70,7 +79,7 @@
         "artists": "梁静茹",
         "cover": "https://p1.music.126.net/u544zkCrn-cHlIyoLHLCBg==/109951163240601196.jpg",
         "playCount": 0,
-        "weeklyRank": 8,
+        "weeklyRank": 9,
         "url": "https://music.163.com/#/song?id=254319"
       },
       {
@@ -79,20 +88,11 @@
         "artists": "梁静茹",
         "cover": "https://p1.music.126.net/Atiga0XBkAAPqt4sDkvBag==/109951170702627170.jpg",
         "playCount": 0,
-        "weeklyRank": 9,
-        "url": "https://music.163.com/#/song?id=254037"
-      },
-      {
-        "id": 1996755298,
-        "name": "Never See Me Again",
-        "artists": "Goostavo",
-        "cover": "https://p1.music.126.net/zsiK_k8JbUCQSI3r5keX2A==/109951171936434402.jpg",
-        "playCount": 0,
         "weeklyRank": 10,
-        "url": "https://music.163.com/#/song?id=1996755298"
+        "url": "https://music.163.com/#/song?id=254037"
       }
     ],
-    "updatedAt": "2026-12-04T20:55:40.329Z",
+    "updatedAt": "2026-12-05T07:56:15.437Z",
     "status": "public-profile"
   }
 }
