@@ -38,21 +38,12 @@
         "url": "https://music.163.com/#/song?id=1891431677"
       },
       {
-        "id": 2606310176,
-        "name": "Miniskirt (Japanese Version)",
-        "artists": "AOA",
-        "cover": "https://p2.music.126.net/H8k8k5xFrO7UMI_imRRgEg==/109951169764804153.jpg",
-        "playCount": 0,
-        "weeklyRank": 5,
-        "url": "https://music.163.com/#/song?id=2606310176"
-      },
-      {
         "id": 22746816,
         "name": "Mr. \"Broken Heart\"",
         "artists": "松下優也",
         "cover": "https://p2.music.126.net/98j3-nElbmPRe8XI0EK2bw==/109951166201753896.jpg",
         "playCount": 0,
-        "weeklyRank": 6,
+        "weeklyRank": 5,
         "url": "https://music.163.com/#/song?id=22746816"
       },
       {
@@ -61,17 +52,8 @@
         "artists": "李荣浩",
         "cover": "https://p2.music.126.net/dvBE3I5IYmDTmZq9SyKoRA==/109951168159576909.jpg",
         "playCount": 0,
-        "weeklyRank": 7,
+        "weeklyRank": 6,
         "url": "https://music.163.com/#/song?id=1997438791"
-      },
-      {
-        "id": 108925,
-        "name": "精灵",
-        "artists": "林俊杰",
-        "cover": "https://p2.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
-        "playCount": 0,
-        "weeklyRank": 8,
-        "url": "https://music.163.com/#/song?id=108925"
       },
       {
         "id": 97357,
@@ -79,20 +61,38 @@
         "artists": "胡夏",
         "cover": "https://p2.music.126.net/GyH5RG2HUo78PJ161NCY8A==/109951165966760453.jpg",
         "playCount": 0,
-        "weeklyRank": 9,
+        "weeklyRank": 7,
         "url": "https://music.163.com/#/song?id=97357"
       },
       {
-        "id": 82384,
-        "name": "Sorry",
+        "id": 3330497350,
+        "name": "女儿心如水",
+        "artists": "黄龄",
+        "cover": "https://p2.music.126.net/DRqbjryjvH65pzr0CaCvYA==/109951172459193218.jpg",
+        "playCount": 0,
+        "weeklyRank": 8,
+        "url": "https://music.163.com/#/song?id=3330497350"
+      },
+      {
+        "id": 28403112,
+        "name": "Lights Up",
         "artists": "方大同",
-        "cover": "https://p2.music.126.net/8fTdTkzJUc4jEcoiV5JNtw==/109951168870789373.jpg",
+        "cover": "https://p2.music.126.net/3Y0A55OzEnqKNiH5ODA54A==/109951172683046522.jpg",
+        "playCount": 0,
+        "weeklyRank": 9,
+        "url": "https://music.163.com/#/song?id=28403112"
+      },
+      {
+        "id": 2721723776,
+        "name": "面面",
+        "artists": "方大同",
+        "cover": "https://p2.music.126.net/3OQyUmAcBOeG6oUhsngyCg==/109951172683034256.jpg",
         "playCount": 0,
         "weeklyRank": 10,
-        "url": "https://music.163.com/#/song?id=82384"
+        "url": "https://music.163.com/#/song?id=2721723776"
       }
     ],
-    "updatedAt": "2026-12-08T18:39:04.964Z",
+    "updatedAt": "2026-12-09T11:34:03.937Z",
     "status": "public-profile"
   }
 }
