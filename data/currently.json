@@ -38,12 +38,21 @@
         "url": "https://music.163.com/#/song?id=472778408"
       },
       {
+        "id": 1997438791,
+        "name": "乌梅子酱",
+        "artists": "李荣浩",
+        "cover": "https://p1.music.126.net/dvBE3I5IYmDTmZq9SyKoRA==/109951168159576909.jpg",
+        "playCount": 0,
+        "weeklyRank": 5,
+        "url": "https://music.163.com/#/song?id=1997438791"
+      },
+      {
         "id": 297757,
         "name": "那年夏天宁静的海",
         "artists": "王心凌",
         "cover": "https://p1.music.126.net/cOklBIgPGuoqir7IGwVs0g==/19235955928205675.jpg",
         "playCount": 0,
-        "weeklyRank": 5,
+        "weeklyRank": 6,
         "url": "https://music.163.com/#/song?id=297757"
       },
       {
@@ -52,7 +61,7 @@
         "artists": "Ariana Grande",
         "cover": "https://p1.music.126.net/S-vEtKGuE7V2hHEkXJ7zdA==/109951169069097690.jpg",
         "playCount": 0,
-        "weeklyRank": 6,
+        "weeklyRank": 7,
         "url": "https://music.163.com/#/song?id=29753938"
       },
       {
@@ -61,7 +70,7 @@
         "artists": "伍佰 & China Blue",
         "cover": "https://p1.music.126.net/ibz3f2b4NWKqYarb3aOyBA==/109951171998891782.jpg",
         "playCount": 0,
-        "weeklyRank": 7,
+        "weeklyRank": 8,
         "url": "https://music.163.com/#/song?id=156736"
       },
       {
@@ -70,7 +79,7 @@
         "artists": "宇多田ヒカル",
         "cover": "https://p1.music.126.net/tMhfrzn5tIsNelc1fQbvKw==/109951173397201047.jpg",
         "playCount": 0,
-        "weeklyRank": 8,
+        "weeklyRank": 9,
         "url": "https://music.163.com/#/song?id=1361336636"
       },
       {
@@ -79,20 +88,11 @@
         "artists": "梁静茹",
         "cover": "https://p1.music.126.net/UfOKakR07SZ663uV6iJrmg==/109951172232905539.jpg",
         "playCount": 0,
-        "weeklyRank": 9,
-        "url": "https://music.163.com/#/song?id=254102"
-      },
-      {
-        "id": 22833991,
-        "name": "기억을 걷는 시간",
-        "artists": "Nell",
-        "cover": "https://p1.music.126.net/cXDTkRDFKSUDMdJPARzdag==/109951170151706631.jpg",
-        "playCount": 0,
         "weeklyRank": 10,
-        "url": "https://music.163.com/#/song?id=22833991"
+        "url": "https://music.163.com/#/song?id=254102"
       }
     ],
-    "updatedAt": "2026-12-20T05:11:11.979Z",
+    "updatedAt": "2026-12-20T12:28:38.055Z",
     "status": "public-profile"
   }
 }
