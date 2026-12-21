@@ -29,22 +29,22 @@
         "url": "https://music.163.com/#/song?id=186513"
       },
       {
-        "id": 472778408,
-        "name": "Bye Bye",
-        "artists": "Mariah Carey",
-        "cover": "https://p1.music.126.net/-fcPGc3qqppRM7j5L8r0EA==/18343152486642090.jpg",
-        "playCount": 0,
-        "weeklyRank": 4,
-        "url": "https://music.163.com/#/song?id=472778408"
-      },
-      {
         "id": 1997438791,
         "name": "乌梅子酱",
         "artists": "李荣浩",
         "cover": "https://p1.music.126.net/dvBE3I5IYmDTmZq9SyKoRA==/109951168159576909.jpg",
         "playCount": 0,
-        "weeklyRank": 5,
+        "weeklyRank": 4,
         "url": "https://music.163.com/#/song?id=1997438791"
+      },
+      {
+        "id": 472778408,
+        "name": "Bye Bye",
+        "artists": "Mariah Carey",
+        "cover": "https://p1.music.126.net/-fcPGc3qqppRM7j5L8r0EA==/18343152486642090.jpg",
+        "playCount": 0,
+        "weeklyRank": 5,
+        "url": "https://music.163.com/#/song?id=472778408"
       },
       {
         "id": 297757,
@@ -56,43 +56,43 @@
         "url": "https://music.163.com/#/song?id=297757"
       },
       {
-        "id": 29753938,
-        "name": "Santa Tell Me",
-        "artists": "Ariana Grande",
-        "cover": "https://p1.music.126.net/S-vEtKGuE7V2hHEkXJ7zdA==/109951169069097690.jpg",
+        "id": 22833991,
+        "name": "기억을 걷는 시간",
+        "artists": "Nell",
+        "cover": "https://p1.music.126.net/cXDTkRDFKSUDMdJPARzdag==/109951170151706631.jpg",
         "playCount": 0,
         "weeklyRank": 7,
-        "url": "https://music.163.com/#/song?id=29753938"
+        "url": "https://music.163.com/#/song?id=22833991"
       },
       {
-        "id": 156736,
-        "name": "泪桥",
-        "artists": "伍佰 & China Blue",
-        "cover": "https://p1.music.126.net/ibz3f2b4NWKqYarb3aOyBA==/109951171998891782.jpg",
+        "id": 88926,
+        "name": "想你的夜",
+        "artists": "关喆",
+        "cover": "https://p1.music.126.net/zu9MjBERozqTv_0NpM91Rg==/109951164094037727.jpg",
         "playCount": 0,
         "weeklyRank": 8,
-        "url": "https://music.163.com/#/song?id=156736"
+        "url": "https://music.163.com/#/song?id=88926"
       },
       {
-        "id": 1361336636,
-        "name": "Come Back To Me",
-        "artists": "宇多田ヒカル",
-        "cover": "https://p1.music.126.net/tMhfrzn5tIsNelc1fQbvKw==/109951173397201047.jpg",
+        "id": 866065093,
+        "name": "EX",
+        "artists": "Kiana Ledé",
+        "cover": "https://p1.music.126.net/M4mtnrlc0lMawI8qcQBJxQ==/109951163405837765.jpg",
         "playCount": 0,
         "weeklyRank": 9,
-        "url": "https://music.163.com/#/song?id=1361336636"
+        "url": "https://music.163.com/#/song?id=866065093"
       },
       {
-        "id": 254102,
-        "name": "情歌",
-        "artists": "梁静茹",
-        "cover": "https://p1.music.126.net/UfOKakR07SZ663uV6iJrmg==/109951172232905539.jpg",
+        "id": 85575,
+        "name": "不要想太多",
+        "artists": "郭顶",
+        "cover": "https://p1.music.126.net/Zxb_k2LI77GLmXGg-k2r0g==/109951170514277229.jpg",
         "playCount": 0,
         "weeklyRank": 10,
-        "url": "https://music.163.com/#/song?id=254102"
+        "url": "https://music.163.com/#/song?id=85575"
       }
     ],
-    "updatedAt": "2026-12-20T12:28:38.055Z",
+    "updatedAt": "2026-12-21T05:48:33.229Z",
     "status": "public-profile"
   }
 }
