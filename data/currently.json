@@ -56,21 +56,12 @@
         "url": "https://music.163.com/#/song?id=472778408"
       },
       {
-        "id": 297757,
-        "name": "那年夏天宁静的海",
-        "artists": "王心凌",
-        "cover": "https://p2.music.126.net/ak2Ezcv6Qea9sdHCFvNnRw==/109951174502987426.jpg",
-        "playCount": 0,
-        "weeklyRank": 7,
-        "url": "https://music.163.com/#/song?id=297757"
-      },
-      {
         "id": 29753938,
         "name": "Santa Tell Me",
         "artists": "Ariana Grande",
         "cover": "https://p2.music.126.net/S-vEtKGuE7V2hHEkXJ7zdA==/109951169069097690.jpg",
         "playCount": 0,
-        "weeklyRank": 8,
+        "weeklyRank": 7,
         "url": "https://music.163.com/#/song?id=29753938"
       },
       {
@@ -79,7 +70,7 @@
         "artists": "Nell",
         "cover": "https://p2.music.126.net/cXDTkRDFKSUDMdJPARzdag==/109951170151706631.jpg",
         "playCount": 0,
-        "weeklyRank": 9,
+        "weeklyRank": 8,
         "url": "https://music.163.com/#/song?id=22833991"
       },
       {
@@ -88,11 +79,20 @@
         "artists": "松下優也",
         "cover": "https://p2.music.126.net/98j3-nElbmPRe8XI0EK2bw==/109951166201753896.jpg",
         "playCount": 0,
-        "weeklyRank": 10,
+        "weeklyRank": 9,
         "url": "https://music.163.com/#/song?id=22746816"
+      },
+      {
+        "id": 156736,
+        "name": "泪桥",
+        "artists": "伍佰 & China Blue",
+        "cover": "https://p2.music.126.net/ibz3f2b4NWKqYarb3aOyBA==/109951171998891782.jpg",
+        "playCount": 0,
+        "weeklyRank": 10,
+        "url": "https://music.163.com/#/song?id=156736"
       }
     ],
-    "updatedAt": "2026-12-21T15:37:17.445Z",
+    "updatedAt": "2026-12-22T00:43:00.063Z",
     "status": "public-profile"
   }
 }
