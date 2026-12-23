@@ -2,22 +2,22 @@
   "netease": {
     "songs": [
       {
-        "id": 3465201773,
-        "name": "心动一半",
-        "artists": "Gareth.T",
-        "cover": "https://p1.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
-        "playCount": 0,
-        "weeklyRank": 1,
-        "url": "https://music.163.com/#/song?id=3465201773"
-      },
-      {
         "id": 25643227,
         "name": "爱你等于爱自己",
         "artists": "王力宏",
         "cover": "https://p1.music.126.net/r4Mxc4dyVbym01BFZtxYMg==/109951169079597324.jpg",
         "playCount": 0,
-        "weeklyRank": 2,
+        "weeklyRank": 1,
         "url": "https://music.163.com/#/song?id=25643227"
+      },
+      {
+        "id": 3465201773,
+        "name": "心动一半",
+        "artists": "Gareth.T",
+        "cover": "https://p1.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
+        "playCount": 0,
+        "weeklyRank": 2,
+        "url": "https://music.163.com/#/song?id=3465201773"
       },
       {
         "id": 254143,
@@ -47,30 +47,12 @@
         "url": "https://music.163.com/#/song?id=1997438791"
       },
       {
-        "id": 254102,
-        "name": "情歌",
-        "artists": "梁静茹",
-        "cover": "https://p1.music.126.net/UfOKakR07SZ663uV6iJrmg==/109951172232905539.jpg",
-        "playCount": 0,
-        "weeklyRank": 6,
-        "url": "https://music.163.com/#/song?id=254102"
-      },
-      {
-        "id": 156736,
-        "name": "泪桥",
-        "artists": "伍佰 & China Blue",
-        "cover": "https://p1.music.126.net/ibz3f2b4NWKqYarb3aOyBA==/109951171998891782.jpg",
-        "playCount": 0,
-        "weeklyRank": 7,
-        "url": "https://music.163.com/#/song?id=156736"
-      },
-      {
         "id": 479422898,
         "name": "鱼仔",
         "artists": "卢广仲",
         "cover": "https://p1.music.126.net/OWnuOmJ7v-h5PMT5BsPGLQ==/18891808788668489.jpg",
         "playCount": 0,
-        "weeklyRank": 8,
+        "weeklyRank": 6,
         "url": "https://music.163.com/#/song?id=479422898"
       },
       {
@@ -79,7 +61,7 @@
         "artists": "Mariah Carey",
         "cover": "https://p1.music.126.net/-fcPGc3qqppRM7j5L8r0EA==/18343152486642090.jpg",
         "playCount": 0,
-        "weeklyRank": 9,
+        "weeklyRank": 7,
         "url": "https://music.163.com/#/song?id=472778408"
       },
       {
@@ -88,11 +70,29 @@
         "artists": "F.I.R.",
         "cover": "https://p1.music.126.net/Kk1nN9Wlg4sCFscPK839cA==/109951172303751220.jpg",
         "playCount": 0,
-        "weeklyRank": 10,
+        "weeklyRank": 8,
         "url": "https://music.163.com/#/song?id=354352"
+      },
+      {
+        "id": 29753938,
+        "name": "Santa Tell Me",
+        "artists": "Ariana Grande",
+        "cover": "https://p1.music.126.net/S-vEtKGuE7V2hHEkXJ7zdA==/109951169069097690.jpg",
+        "playCount": 0,
+        "weeklyRank": 9,
+        "url": "https://music.163.com/#/song?id=29753938"
+      },
+      {
+        "id": 2652410536,
+        "name": "别看我只是一只羊(《喜羊羊与灰太狼》动画片尾曲)",
+        "artists": "古倩敏",
+        "cover": "https://p1.music.126.net/9LBJ4Sg53Y_akOtYBnS16g==/109951172864598661.jpg",
+        "playCount": 0,
+        "weeklyRank": 10,
+        "url": "https://music.163.com/#/song?id=2652410536"
       }
     ],
-    "updatedAt": "2026-12-22T23:13:24.637Z",
+    "updatedAt": "2026-12-23T06:09:02.169Z",
     "status": "public-profile"
   }
 }
