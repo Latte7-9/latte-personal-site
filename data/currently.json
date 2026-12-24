@@ -11,22 +11,22 @@
         "url": "https://music.163.com/#/song?id=25643227"
       },
       {
-        "id": 3465201773,
-        "name": "心动一半",
-        "artists": "Gareth.T",
-        "cover": "https://p2.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
-        "playCount": 0,
-        "weeklyRank": 2,
-        "url": "https://music.163.com/#/song?id=3465201773"
-      },
-      {
         "id": 479979440,
         "name": "最初的记忆",
         "artists": "徐佳莹",
         "cover": "https://p2.music.126.net/ZZAQGWl9mR7g5xCyWWH3Pw==/19149094509535913.jpg",
         "playCount": 0,
-        "weeklyRank": 3,
+        "weeklyRank": 2,
         "url": "https://music.163.com/#/song?id=479979440"
+      },
+      {
+        "id": 3465201773,
+        "name": "心动一半",
+        "artists": "Gareth.T",
+        "cover": "https://p2.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
+        "playCount": 0,
+        "weeklyRank": 3,
+        "url": "https://music.163.com/#/song?id=3465201773"
       },
       {
         "id": 22778715,
@@ -92,7 +92,7 @@
         "url": "https://music.163.com/#/song?id=2652410536"
       }
     ],
-    "updatedAt": "2026-12-24T14:04:58.068Z",
+    "updatedAt": "2026-12-24T23:00:21.894Z",
     "status": "public-profile"
   }
 }
